@@ -284,8 +284,8 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>Vuori Deals Watch (0 In-Stock on Vuori.com)</h1>
-    <p>Updated Sun Dec 20, 2026, 5:35 AM CST (Central Time) · Live stock verified per size on Vuori.com · All prices are pre-tax (Waco sales tax ≈ 8.25%) · Before buying, check <a href="https://www.cashbackmonitor.com/" target="_blank" rel="noopener">CashbackMonitor</a> for the highest portal rate.</p>
+    <h1>Vuori Deals Watch (2 In-Stock on Vuori.com)</h1>
+    <p>Updated Sun Dec 20, 2026, 5:52 AM CST (Central Time) · Live stock verified per size on Vuori.com · All prices are pre-tax (Waco sales tax ≈ 8.25%) · Before buying, check <a href="https://www.cashbackmonitor.com/" target="_blank" rel="noopener">CashbackMonitor</a> for the highest portal rate.</p>
   </div>
 </header>
 
@@ -293,10 +293,10 @@
   <div class="controls">
     <input id="q" type="search" placeholder="Search title, color…">
     <div class="pills" id="catPills">
-      <button class="pill active" data-cat="All">All (0)</button>
+      <button class="pill active" data-cat="All">All (2)</button>
       <button class="pill" data-cat="long-sleeve">Long-Sleeve XL &lt;$60 (0)</button>
-      <button class="pill" data-cat="polo">Polos XL &lt;$60 (0)</button>
-      <button class="pill" data-cat="pants">Pants 36x32 &lt;$80 (0)</button>
+      <button class="pill" data-cat="polo">Polos XL &lt;$60 (1)</button>
+      <button class="pill" data-cat="pants">Pants 36x32 &lt;$80 (1)</button>
     </div>
     <select id="sortSel">
       <option value="pct">Sort: Biggest % Off</option>
@@ -321,7 +321,7 @@
 </section>
 
 <script>
-const ITEMS = [];
+const ITEMS = [{"cat": "polo", "title": "Strato Tech Polo", "color": "Storm Blue Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/strato-tech-polo-storm-blue-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V188MBH_SP26_M_TOPS_FRONT_2.png?v=1770165675", "fs": false, "note": "placket unconfirmed"}, {"cat": "pants", "title": "Aim Pant", "color": "Khaki", "size": "36x32", "price": 71.0, "full": 89.0, "pct": 20.2, "saved": 18.0, "url": "https://vuoriclothing.com/products/aim-pant-khaki", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V431KHK_FA24_M_ECOMM_PANTS_FRONT_ALT_BOTTOMS_3.jpg?v=1743124738", "fs": false, "note": ""}];
 const LEADS = [{"cat": "pants", "product": "Aim Pants - Men's", "color": "Khaki", "price": 71.13, "full": 89.0, "url": "https://www.rei.com/product/C00954/vuori-aim-pants-mens", "size": "36x32"}];
 const CATNAME = {'long-sleeve':'Long-Sleeve','polo':'Polo','pants':'Pants'};
 const qEl = document.getElementById('q');
