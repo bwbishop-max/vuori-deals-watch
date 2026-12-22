@@ -284,8 +284,8 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>Vuori Deals Watch (0 In-Stock on Vuori.com)</h1>
-    <p>Updated Tue Dec 22, 2026, 5:25 AM CST (Central Time) · Live stock verified per size on Vuori.com · All prices are pre-tax (Waco sales tax ≈ 8.25%) · Before buying, check <a href="https://www.cashbackmonitor.com/" target="_blank" rel="noopener">CashbackMonitor</a> for the highest portal rate.</p>
+    <h1>Vuori Deals Watch (13 In-Stock on Vuori.com)</h1>
+    <p>Updated Tue Dec 22, 2026, 5:35 AM CST (Central Time) · Live stock verified per size on Vuori.com · All prices are pre-tax (Waco sales tax ≈ 8.25%) · Before buying, check <a href="https://www.cashbackmonitor.com/" target="_blank" rel="noopener">CashbackMonitor</a> for the highest portal rate.</p>
   </div>
 </header>
 
@@ -293,10 +293,10 @@
   <div class="controls">
     <input id="q" type="search" placeholder="Search title, color…">
     <div class="pills" id="catPills">
-      <button class="pill active" data-cat="All">All (0)</button>
-      <button class="pill" data-cat="long-sleeve">Long-Sleeve XL &lt;$60 (0)</button>
-      <button class="pill" data-cat="polo">Polos XL &lt;$60 (0)</button>
-      <button class="pill" data-cat="pants">Pants 36x32 &lt;$80 (0)</button>
+      <button class="pill active" data-cat="All">All (13)</button>
+      <button class="pill" data-cat="long-sleeve">Long-Sleeve XL &lt;$60 (1)</button>
+      <button class="pill" data-cat="polo">Polos XL &lt;$60 (4)</button>
+      <button class="pill" data-cat="pants">Pants 36x32 &lt;$80 (8)</button>
     </div>
     <select id="sortSel">
       <option value="pct">Sort: Biggest % Off</option>
@@ -321,7 +321,7 @@
 </section>
 
 <script>
-const ITEMS = [];
+const ITEMS = [{"cat": "long-sleeve", "title": "Long Sleeve Strato Tech Tee", "color": "Fire Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/long-sleeve-strato-tech-tee-fire-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V178HHO_SP26_M_TOPS_DETAIL_9.jpg?v=1767728612", "fs": false, "note": ""}, {"cat": "polo", "title": "Strato Tech Polo", "color": "Agate Green Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/strato-tech-polo-agate-green-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V188HGN_SP26_M_TOPS_FRONT_3.jpg?v=1765914858", "fs": false, "note": "placket unconfirmed"}, {"cat": "polo", "title": "Strato Tech Polo", "color": "Raisin Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/strato-tech-polo-raisin-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V188HRA_FA25_M_ECOMM_TOPS_FRONT_2.jpg?v=1758664004", "fs": false, "note": "placket unconfirmed"}, {"cat": "polo", "title": "Strato Tech Polo", "color": "Salty Air Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/strato-tech-polo-salty-air-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V188YAH_SP26_M_TOPS_FRONT_2.png?v=1773851718", "fs": false, "note": "placket unconfirmed"}, {"cat": "polo", "title": "Strato Tech Polo", "color": "Storm Blue Heather", "size": "XL", "price": 54.0, "full": 68.0, "pct": 20.6, "saved": 14.0, "url": "https://vuoriclothing.com/products/strato-tech-polo-storm-blue-heather", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V188MBH_SP26_M_TOPS_FRONT_2.png?v=1770165675", "fs": false, "note": "placket unconfirmed"}, {"cat": "pants", "title": "Vuori Meta\u2122 Pant Athletic Slim Fit 32\"", "color": "Dusty Blue", "size": "36x32", "price": 64.0, "full": 128.0, "pct": 50.0, "saved": 64.0, "url": "https://vuoriclothing.com/products/meta-pant-athletic-slim-32-dusty-blue", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V430DBL_FA25_M_BOTTOMS_FRONT_2.jpg?v=1761252356", "fs": true, "note": ""}, {"cat": "pants", "title": "Vuori Meta\u2122 Pant Athletic Slim Fit 32\"", "color": "Sea Fog", "size": "36x32", "price": 64.0, "full": 128.0, "pct": 50.0, "saved": 64.0, "url": "https://vuoriclothing.com/products/meta-pant-athletic-slim-32-sea-fog", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V430SFG_FA25_M_ECOMM_BOTTOMS_FRONT_2.jpg?v=1771009952", "fs": true, "note": ""}, {"cat": "pants", "title": "Vuori Meta\u2122 Pant Athletic Slim Fit 32\"", "color": "Vapor", "size": "36x32", "price": 64.0, "full": 128.0, "pct": 50.0, "saved": 64.0, "url": "https://vuoriclothing.com/products/meta-pant-vapor", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V430VAP_SP24_M_ECOMM_BOTTOMS_FULL_3.jpg?v=1758744665", "fs": true, "note": ""}, {"cat": "pants", "title": "Vuori Meta\u2122 Pant Athletic Slim Fit 32\u201d", "color": "Dark Oregano", "size": "36x32", "price": 64.0, "full": 128.0, "pct": 50.0, "saved": 64.0, "url": "https://vuoriclothing.com/products/meta-pant-dark-oregano", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V430DOR_FA25_M_BOTTOMS_FRONT_1.jpg?v=1760461520", "fs": true, "note": ""}, {"cat": "pants", "title": "Aim Trouser Athletic Slim Fit 32\"", "color": "Gull Grey Linen Texture", "size": "36x32", "price": 68.0, "full": 98.0, "pct": 30.6, "saved": 30.0, "url": "https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-32-gull-grey-linen-texture", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V4110GLR_FA26_M_BOTTOMS_FRONT_1.png?v=1783711699", "fs": false, "note": ""}, {"cat": "pants", "title": "Vuori Meta\u2122 Pant Classic Fit 32\"", "color": "Warm Grey", "size": "36x32", "price": 69.0, "full": 138.0, "pct": 50.0, "saved": 69.0, "url": "https://vuoriclothing.com/products/meta-pant-classic-fit-32-warm-grey", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V4009WGR_SP26_M_BOTTOMS_FRONT_2_a6551c69-1ba5-4bac-a060-50f2e575e8f9.png?v=1770239951", "fs": true, "note": ""}, {"cat": "pants", "title": "Aim Pant", "color": "Khaki", "size": "36x32", "price": 71.0, "full": 89.0, "pct": 20.2, "saved": 18.0, "url": "https://vuoriclothing.com/products/aim-pant-khaki", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V431KHK_FA24_M_ECOMM_PANTS_FRONT_ALT_BOTTOMS_3.jpg?v=1743124738", "fs": false, "note": ""}, {"cat": "pants", "title": "Aim Trouser Athletic Slim Fit 32\"", "color": "Slate Rock", "size": "36x32", "price": 78.0, "full": 98.0, "pct": 20.4, "saved": 20.0, "url": "https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-32-slate-rock", "img": "https://cdn.shopify.com/s/files/1/0022/4008/6074/files/V4110SLR_SP26_M_BOTTOMS_FRONT_2.png?v=1772740120", "fs": false, "note": ""}];
 const LEADS = [];
 const CATNAME = {'long-sleeve':'Long-Sleeve','polo':'Polo','pants':'Pants'};
 const qEl = document.getElementById('q');
